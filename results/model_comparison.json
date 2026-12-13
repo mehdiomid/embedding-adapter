@@ -1,0 +1,50 @@
+{
+ "split": "nfcorpus test",
+ "n_queries": 323,
+ "rows": [
+  {
+   "system": "ada-002 (raw)",
+   "model": "text-embedding-ada-002",
+   "release": "Dec 2022",
+   "dims": 1536,
+   "ndcg@10": 0.37170211284639854,
+   "recall@10": 0.18419892059222798,
+   "recall@100": 0.3515239564754365,
+   "mrr@10": 0.5769312988353236,
+   "map@100": 0.18215664757375405
+  },
+  {
+   "system": "3-small (raw)",
+   "model": "text-embedding-3-small",
+   "release": "Jan 2024",
+   "dims": 1536,
+   "ndcg@10": 0.3854037532430894,
+   "recall@10": 0.18419768732513916,
+   "recall@100": 0.36187602836879995,
+   "mrr@10": 0.595139810310089,
+   "map@100": 0.18724532036511657
+  },
+  {
+   "system": "3-large (raw)",
+   "model": "text-embedding-3-large",
+   "release": "Jan 2024",
+   "dims": 3072,
+   "ndcg@10": 0.42148962908567783,
+   "recall@10": 0.21221259105931042,
+   "recall@100": 0.3906947229926624,
+   "mrr@10": 0.6270406408177307,
+   "map@100": 0.20897973704966474
+  },
+  {
+   "system": "3-large + adapter (final)",
+   "model": "text-embedding-3-large",
+   "release": "this work",
+   "dims": 3072,
+   "ndcg@10": 0.5108306089179618,
+   "recall@10": 0.2753916720555351,
+   "recall@100": 0.5408027335036755,
+   "mrr@10": 0.6766610152833064,
+   "map@100": 0.3109062514178718
+  }
+ ]
+}

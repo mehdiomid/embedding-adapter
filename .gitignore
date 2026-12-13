@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+data/raw/
+data/embeddings/
+results/*/models/
+results/*/v0/models/
+results/dummy_test/
+*.log
+article/

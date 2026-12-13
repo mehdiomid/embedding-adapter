@@ -1,0 +1,9 @@
+# Intel Mac: torch 2.2.2 is the last x86_64 macOS build and needs numpy<2 and Python <=3.12
+torch==2.2.2
+numpy<2
+openai>=1.0
+rank_bm25
+scipy
+matplotlib
+python-dotenv
+pytest
